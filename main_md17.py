@@ -350,3 +350,6 @@ def train(model, optimizer, epoch, loader, backprop=True):
 
 if __name__ == "__main__":
     best_train_loss, best_val_loss, best_test_loss, best_epoch = main()
+    
+    
+    
